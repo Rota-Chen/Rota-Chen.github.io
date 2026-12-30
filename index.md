@@ -5,4 +5,4 @@ University of Michigan, Ann Arbor
 
 ## Curriculum Vitae
 
-[View my CV (PDF)](Pengyu_Chen_CV.pdf)
+[View my CV (PDF)](/Chen_Pengyu_CV.pdf)
